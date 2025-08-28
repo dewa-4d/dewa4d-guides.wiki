@@ -3,8 +3,8 @@
 Jika membutuhkan bantuan, Anda dapat menghubungi tim DEWA4D melalui metode resmi berikut.
 
 ## Cara Menghubungi
-- Website resmi: [dewa4d.jp.net](https://dewa4d.jp.net)
-- Formulir kontak: [Form Support](#) *(bisa ditambahkan nanti)*
+- Website resmi: [dewa4d](https://dewa4d.jp.net)
+- Formulir kontak: [Form Support](https://dewa4d.jp.net)
 
 ## Internal Link
 - Kembali ke [Home](Home)
