@@ -1,4 +1,3 @@
-# Home
 
 DEWA4D menghadirkan informasi dan panduan lengkap seputar platform online terpercaya, tips optimalisasi, dan resource resmi untuk pengguna setia. Temukan berbagai insight yang meningkatkan pengalaman digital Anda.
 
